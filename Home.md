@@ -14,7 +14,7 @@ To make it short POSH# is aimed at asynchronous, iterative development of artifi
 POSH dynamic plans are a technique for implementing Behaviour Oriented Design action selection for the control of intelligent systems. This is a C# mono implementation. See http://www.cs.bath.ac.uk/~jjb/web/pyposh.html for a more detailed description.
 
 ## Additional Information ##
-[Setting up the Environment](DevEnvSetUp.md)
+[Setting up the Environment](DevEnvSetUp)
 
 ## Downloads ##
 [Download Page](https://plus.google.com/103394658570057509385)
