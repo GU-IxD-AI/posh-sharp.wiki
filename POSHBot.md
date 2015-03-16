@@ -67,7 +67,7 @@ This web page provides information to get you running in POSH using our Unreal T
     * join this map in spectator mode to observe the bot
 
   * **Modify your bot:**
-    * Now follow the [POSH installation instructions](DevEnvSetUp.md), if you have not already done so.
+    * Now follow the [POSH installation instructions](DevEnvSetUp), if you have not already done so.
     * As you probably have observed the bot is not the smartest or best player. If you want to change that you can modify either its action plan, or is behaviour library. The action plan is for prioritizing the different actions the bot can take and to allow easy combination of different primitive actions combining them into a more sophisticated behaviour. Modifying the behaviour library is a bit more complicated but allows you to include new actions or lower level approaches such as path-finding, or even learning.
     * start !Xamarin Studio open the !POSHBot project options menu; if you are not sure how have a look at the previous environment instructions on how to access the options menu ![https://googledrive.com/host/0B_0aVieboMdWdVRvV0xCOS0zMzA/Xamarin5.png](https://googledrive.com/host/0B_0aVieboMdWdVRvV0xCOS0zMzA/Xamarin5.png)
     * check if under Build -> Custom Commands those two commands are set:
