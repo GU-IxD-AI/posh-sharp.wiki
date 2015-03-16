@@ -23,8 +23,8 @@ This web page provides information to get you running in POSH using our Unreal T
       * Copy the files from the sub directories in the zip directory (once you've unzipped it) into the directories with the same names under drive\_c/Unreal Anthology/UT2004
     * To make it easier to see what's going on with your bot, you might want to use this simplified level file SimpleMaze.
     * Move the map file to the Maps directory under your UT2004 directory.
-  * The UT2004 behaviour library comes with our standard POSH distributions([POSH-sharp](http://code.google.com/p/posh-sharp) and [jyPOSH](https://sourceforge.net/projects/jyposh/)).
-  * You may also want to download [Abode-star](http://code.google.com/p/abode-star/) to help edit your POSH plans.
+  * The UT2004 behaviour library comes with our standard POSH distributions([POSH-sharp](https://github.com/suegy/posh-sharp) and [jyPOSH](https://sourceforge.net/projects/jyposh/)).
+  * You may also want to download [Abode-star](https://github.com/suegy/abode-star) to help edit your POSH plans.
 
 
 ### Here's what you need to do to run things: ###
@@ -87,7 +87,7 @@ This web page provides information to get you running in POSH using our Unreal T
 
 ### References ###
 
-[Abode-star](http://code.google.com/p/abode-star/)
+[Abode-star](https://github.com/suegy/abode-star)
 
 [CodeWeavers](http://www.codeweavers.com/)
 
