@@ -44,5 +44,5 @@ If you have finished downloading/cloning the repository you are now able to set 
   * The only thing left is enable external assembly debugging. To do so, in the main window under Tools -> Options you will find a group called Project and the Debugger. Check that {{{Debug project code only;}} is not tickt ![https://googledrive.com/host/0B_0aVieboMdWdVRvV0xCOS0zMzA/Xamarin6.png](https://googledrive.com/host/0B_0aVieboMdWdVRvV0xCOS0zMzA/Xamarin6.png)
 
 # Create your own project or try extending POSHBot! #
-  * If you want to work with POSHBot try following page page to get going! [POSHBot](POSHBot.md)
+  * If you want to work with POSHBot try following page page to get going! [POSHBot](POSHBot)
 # Enjoy Programming! #
