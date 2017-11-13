@@ -7,7 +7,7 @@ Following instructions and information are based on [Setting up POSH sharp](DevE
 Behavior Oriented Design (BOD) is a way to develop AI systems.  It requires a modular behavior library in any OO language, and a version of POSH action selection for that language. POSH-sharp is a version of POSH that is based on .NET C# using [mono](http://www.mono-project.com).  Unreal Tournament 2004 (UT2004) is a commercial game that you can buy quite cheaply on ebay/amazon, since it's a bit old now.
 
 This web page provides information to get you running in POSH using our Unreal Tournament behavior library.  (Note the screenshot is from a Windows system using UT2004 including the latest patch.)
-![Unreal Tournament Development Setup](https://drive.google.com/file/d/0B_0aVieboMdWdURmalhDWFFaOG8/view?usp=sharing)
+
 ![https://googledrive.com/host/0B_0aVieboMdWR0FaY0YyNS1lbVk/UTDev1.png](https://drive.google.com/file/d/0B_0aVieboMdWdURmalhDWFFaOG8/view?usp=sharing)
 
 ### Here's what you need to download: ###
