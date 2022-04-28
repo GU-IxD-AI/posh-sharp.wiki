@@ -8,7 +8,7 @@ Behavior Oriented Design (BOD) is a way to develop AI systems.  It requires a mo
 
 This web page provides information to get you running in POSH using our Unreal Tournament behavior library.  (Note the screenshot is from a Windows system using UT2004 including the latest patch.)
 
-![https://googledrive.com/host/0B_0aVieboMdWR0FaY0YyNS1lbVk/UTDev1.png](https://drive.google.com/file/d/0B_0aVieboMdWdURmalhDWFFaOG8/view?usp=sharing)
+![image](https://drive.google.com/uc?export=view&id=0B_0aVieboMdWdURmalhDWFFaOG8)
 
 ### Here's what you need to download: ###
 
