@@ -21,19 +21,19 @@ After installation of the above mentioned software or their alternatives we are 
     * download the latest sources using
 ` git clone https://github.com/suegy/posh-sharp.git `
   * if you are using SmartGIT (recommended)
-    * open menu "Project" -> "Clone ..." Smartgit2a.png ![image](https://drive.google.com/uc?export=view&id=<0B_0aVieboMdWcjQta0pyc1VpWTg>) [[https://drive.google.com/file/d/0B_0aVieboMdWcjQta0pyc1VpWTg/view?usp=sharing&resourcekey=0-_ZPBMHl2KG6V88PES8b84w]]
-    * put ` https://code.google.com/p/posh-sharp ` into the Remote GIT URL text field ![https://googledrive.com/host/0B_0aVieboMdWSWdIdDdfQkUxcDQ/Smartgit3.jpg](https://googledrive.com/host/0B_0aVieboMdWSWdIdDdfQkUxcDQ/Smartgit3.jpg)
+    * open menu "Project" -> "Clone ..." ![image](https://drive.google.com/uc?export=view&id=0B_0aVieboMdWcjQta0pyc1VpWTg) 
+    * put ` https://code.google.com/p/posh-sharp ` into the Remote GIT URL text field ![image](https://drive.google.com/uc?export=view&id=0B_0aVieboMdWUFF4a1hzOWxJSU0) 
     * press "Next"
-    * Select `GIT` as repository type otherwise it won't work properly as we are using GIT ![https://googledrive.com/host/0B_0aVieboMdWSWdIdDdfQkUxcDQ/Smartgit4a.png](https://googledrive.com/host/0B_0aVieboMdWSWdIdDdfQkUxcDQ/Smartgit4a.png)
-    * put ` D:\Projects\POSH ` into the Path field ![https://googledrive.com/host/0B_0aVieboMdWSWdIdDdfQkUxcDQ/Smartgit5a.png](https://googledrive.com/host/0B_0aVieboMdWSWdIdDdfQkUxcDQ/Smartgit5a.png)
+    * Select `GIT` as repository type otherwise it won't work properly as we are using GIT ![image](https://drive.google.com/uc?export=view&id=0B_0aVieboMdWREhmMmtLdl83RWc)
+    * put ` D:\Projects\POSH ` into the Path field  ![image](https://drive.google.com/uc?export=view&id=0B_0aVieboMdWNVhQeGthNmxaM1E)
     * press "Next"
     * enter a clever name for new new project so that you can remember it; I recommend naming it "POSH" or "POSH-sharp" or "sharp POSH stuff" ;)
     * press "FINISH"
-  * you should now have downloaded the latest sources for POSH# and it should look like this ![https://googledrive.com/host/0B_0aVieboMdWSWdIdDdfQkUxcDQ/Smartgit6a.png](https://googledrive.com/host/0B_0aVieboMdWSWdIdDdfQkUxcDQ/Smartgit6a.png)
+  * you should now have downloaded the latest sources for POSH# and it should look like this ![image](https://drive.google.com/uc?export=view&id=0B_0aVieboMdWT3NRbi1TVEZRRmM)
 
 ## Set Up the Environment ##
 If you have finished downloading/cloning the repository you are now able to set up your IDE.
-  * navigate into your newly cloned source folder (from the steps above) and right click the solution file `POSH-sharp.sln` -> select "Open With ..." and choose Xamarin Studio ![https://googledrive.com/host/0B_0aVieboMdWdVRvV0xCOS0zMzA/Xamarin1.png](https://googledrive.com/host/0B_0aVieboMdWdVRvV0xCOS0zMzA/Xamarin1.png)
+  * navigate into your newly cloned source folder (from the steps above) and right click the solution file `POSH-sharp.sln` -> select "Open With ..." and choose Xamarin Studio ![image](https://drive.google.com/uc?export=view&id=0B_0aVieboMdWREhmMmtLdl83RWc)  Xamarin1.png)
     * If there is no option for Xamarin Studio you might check if it installed correctly on your machine.
   * Your project view should look like this presenting you the different projects inside the solution. ![https://googledrive.com/host/0B_0aVieboMdWdVRvV0xCOS0zMzA/Xamarin2.png](https://googledrive.com/host/0B_0aVieboMdWdVRvV0xCOS0zMzA/Xamarin2.png)
 
