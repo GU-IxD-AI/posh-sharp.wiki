@@ -1,4 +1,4 @@
-#developing POSHBOT.
+# Developing POSHBOT
 
 Following instructions and information are based on [Setting up POSH sharp](DevEnvSetUp)
 
@@ -52,7 +52,7 @@ This web page provides information to get you running in POSH using our Unreal T
     * If you want to run the bot without setting up the development environment first download the release version linked in references called !POSHBot-debug-release.
     * If you want to compile the latest version of the bot build a bot first by following the instructions below for building a bot.
     * Open a "Command Prompt"/"Terminal" and navigate into your POSH folder
-    * if your POSH-sharp folder is in `D:\Projects\POSH-sharp` use {{cd}}} to navigate into that folder
+    * if your POSH-sharp folder is in `D:\Projects\POSH-sharp` use `cd` to navigate into that folder
       * if you use the release version you should find a file called `StartMe.bat` which you can now start if the game is already running
       * if you are using the development sources you can hit the run button or go into `/bin/Debug` on the command prompt and start `StartMe.bat` as well
     * fire up your POSH Engine and start your bot
