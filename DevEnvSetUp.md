@@ -33,15 +33,15 @@ After installation of the above mentioned software or their alternatives we are 
 
 ## Set Up the Environment ##
 If you have finished downloading/cloning the repository you are now able to set up your IDE.
-  * navigate into your newly cloned source folder (from the steps above) and right click the solution file `POSH-sharp.sln` -> select "Open With ..." and choose Xamarin Studio ![image](https://drive.google.com/uc?export=view&id=0B_0aVieboMdWREhmMmtLdl83RWc)  Xamarin1.png)
+  * navigate into your newly cloned source folder (from the steps above) and right click the solution file `POSH-sharp.sln` -> select "Open With ..." and choose Xamarin Studio ![image](https://drive.google.com/uc?export=view&id=0B_0aVieboMdWaFczenJjdVRQWUU)
     * If there is no option for Xamarin Studio you might check if it installed correctly on your machine.
-  * Your project view should look like this presenting you the different projects inside the solution. ![https://googledrive.com/host/0B_0aVieboMdWdVRvV0xCOS0zMzA/Xamarin2.png](https://googledrive.com/host/0B_0aVieboMdWdVRvV0xCOS0zMzA/Xamarin2.png)
+  * Your project view should look like this presenting you the different projects inside the solution. ![image](https://drive.google.com/uc?export=view&id=0B_0aVieboMdWUHZyWUlVZkd4dnM)
 
 ### !!!Before starting we should check if everything is set correctly!!! ###
 
-  * Open the options menu for the start-up project _**POSH-sharp** (A Start-up project defines the execution point for a solution.)_. To do so click on the small icon right of the bold project. Then press on options. ![https://googledrive.com/host/0B_0aVieboMdWdVRvV0xCOS0zMzA/Xamarin3a.png](https://googledrive.com/host/0B_0aVieboMdWdVRvV0xCOS0zMzA/Xamarin3a.png)
-  * You should see the following screen. Now add the run parameters under RUN -> General and put your parameters into the parameter field, eg. `-v -a=PoshBot.dll POSHBot`. ![https://googledrive.com/host/0B_0aVieboMdWdVRvV0xCOS0zMzA/Xamarin4.png](https://googledrive.com/host/0B_0aVieboMdWdVRvV0xCOS0zMzA/Xamarin4.png)
-  * The only thing left is enable external assembly debugging. To do so, in the main window under Tools -> Options you will find a group called Project and the Debugger. Check that {{{Debug project code only;}} is not tickt ![https://googledrive.com/host/0B_0aVieboMdWdVRvV0xCOS0zMzA/Xamarin6.png](https://googledrive.com/host/0B_0aVieboMdWdVRvV0xCOS0zMzA/Xamarin6.png)
+  * Open the options menu for the start-up project _**POSH-sharp** (A Start-up project defines the execution point for a solution.)_. To do so click on the small icon right of the bold project. Then press on options.![image](https://drive.google.com/uc?export=view&id=0B_0aVieboMdWTUFtbUJRNk9yU00)
+  * You should see the following screen. Now add the run parameters under RUN -> General and put your parameters into the parameter field, eg. `-v -a=PoshBot.dll POSHBot`. ![image](https://drive.google.com/uc?export=view&id=0B_0aVieboMdWaDVkOVN4Q1p3R00)
+  * The only thing left is enable external assembly debugging. To do so, in the main window under Tools -> Options you will find a group called Project and the Debugger. Check that {{{Debug project code only;}} is not tickt ![image](https://drive.google.com/uc?export=view&id=0B_0aVieboMdWR1hFenBmMkZZQ3M)
 
 # Create your own project or try extending POSHBot! #
   * If you want to work with POSHBot try following page page to get going! [POSHBot](POSHBot)
