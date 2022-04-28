@@ -25,4 +25,6 @@ POSH dynamic plans are a technique for implementing Behaviour Oriented Design ac
 ## People Involved: ##
 [Swen Gaudl](http://www.swen.fairrats.eu)
 
-[Zack Lyons](https://twitter.com/zackl90)
+## Previously Involved: ##
+
+* 2015 - 2016 [Zack Lyons](https://twitter.com/zackl90)
