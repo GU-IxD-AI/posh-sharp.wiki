@@ -21,7 +21,7 @@ After installation of the above mentioned software or their alternatives we are 
     * download the latest sources using
 ` git clone https://github.com/suegy/posh-sharp.git `
   * if you are using SmartGIT (recommended)
-    * open menu "Project" -> "Clone ..." ![https://googledrive.com/host/0B_0aVieboMdWSWdIdDdfQkUxcDQ/Smartgit2a.png](https://googledrive.com/host/0B_0aVieboMdWSWdIdDdfQkUxcDQ/Smartgit2a.png)
+    * open menu "Project" -> "Clone ..." ![Smartgit2a.png](https://drive.google.com/file/d/0B_0aVieboMdWcjQta0pyc1VpWTg/view?usp=sharing&resourcekey=0-_ZPBMHl2KG6V88PES8b84w)
     * put ` https://code.google.com/p/posh-sharp ` into the Remote GIT URL text field ![https://googledrive.com/host/0B_0aVieboMdWSWdIdDdfQkUxcDQ/Smartgit3.jpg](https://googledrive.com/host/0B_0aVieboMdWSWdIdDdfQkUxcDQ/Smartgit3.jpg)
     * press "Next"
     * Select `GIT` as repository type otherwise it won't work properly as we are using GIT ![https://googledrive.com/host/0B_0aVieboMdWSWdIdDdfQkUxcDQ/Smartgit4a.png](https://googledrive.com/host/0B_0aVieboMdWSWdIdDdfQkUxcDQ/Smartgit4a.png)
